@@ -1218,6 +1218,30 @@ Hi there! ❤️ I build Mac apps in public and maintain this repo. Follow me on
       <td><strong>50% OFF</strong> first year of Pro Yearly ($14.99 → $7.49) · <code>NINJABF26</code></td>
       <td>Nov 24 - Dec 2, 2026</td>
     </tr>
+    <tr>
+      <td align="center">🔥</td>
+      <td><a href="https://www.atzuno.com/go/gh-1128-bf-macapps/safe-data-cleaner/">Atzuno Safe Data Cleaner</a></td>
+      <td>Disk Cleaner</td>
+      <td>Native Mac cleaner that shows what is safe to delete. Every item is rated Safe, Review, Backup recommended or Protected, and nothing is deleted until you approve it.</td>
+      <td><strong>50% OFF</strong> one-time licence, $24.99 → $12.49 · <code>BF50</code> (applied by the Buy button)</td>
+      <td>Nov 25 - Dec 6, 2026</td>
+    </tr>
+    <tr>
+      <td align="center">🔥</td>
+      <td><a href="https://www.atzuno.com/go/gh-1128-bf-macapps/mac-photo-cleaner/">Atzuno: Photo &amp; Video Cleaner for Mac</a></td>
+      <td>Photo Cleanup</td>
+      <td>Native Mac app that finds duplicate photos in folders, Photos, Lightroom Classic and Capture One and deletes them safely. Clean your first 100 photos free.</td>
+      <td><strong>50% OFF</strong> pay once, $14.99 → $7.49 · <code>BF50</code>; Mac App Store half price, no code</td>
+      <td>Nov 25 - Dec 6, 2026</td>
+    </tr>
+    <tr>
+      <td align="center">🔥</td>
+      <td><a href="https://caddora.ie/go/gh-1128-bf-macapps/cameleon/">Cameleon Skins For Safari</a></td>
+      <td>Safari Extension</td>
+      <td>Safari extension that recolours any website with one of six skins, four dark and two light. Colour only, no data collected.</td>
+      <td><strong>FREE</strong> on the Mac App Store (regular $2.99) · No code needed</td>
+      <td>Nov 25 - Dec 6, 2026</td>
+    </tr>
   </tbody>
 </table>
 
