@@ -1218,6 +1218,14 @@ Hi there! ❤️ I build Mac apps in public and maintain this repo. Follow me on
       <td><strong>50% OFF</strong> first year of Pro Yearly ($14.99 → $7.49) · <code>NINJABF26</code></td>
       <td>Nov 24 - Dec 2, 2026</td>
     </tr>
+    <tr>
+      <td align="center">💎</td>
+      <td><a href="https://novafieldstudio.com/soundcontour/">Sound Contour</a></td>
+      <td>System-wide Equalizer (native macOS)</td>
+      <td>Equalizer for everything your Mac plays, with no audio driver to install: bass and treble, 10-band graphic and parametric EQ, 42 presets, and a preset for each pair of headphones and each app. iPhone and iPad remote included. Submitted by the maker.</td>
+      <td><strong>20% OFF</strong> one-time Pro unlock (Mac App Store) · $9.99 → $7.99 · No code needed</td>
+      <td>Nov 27 - Nov 30, 2026</td>
+    </tr>
   </tbody>
 </table>
 
