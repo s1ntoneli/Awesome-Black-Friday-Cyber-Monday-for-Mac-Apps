@@ -1218,6 +1218,14 @@ Hi there! ❤️ I build Mac apps in public and maintain this repo. Follow me on
       <td><strong>50% OFF</strong> first year of Pro Yearly ($14.99 → $7.49) · <code>NINJABF26</code></td>
       <td>Nov 24 - Dec 2, 2026</td>
     </tr>
+    <tr>
+      <td align="center">💎</td>
+      <td><a href="https://cinenotch.cam/?ref=s1ntoneli-mac-bf">CineNotch</a></td>
+      <td>Picture in Picture (macOS)</td>
+      <td>Docks Picture in Picture into your MacBook’s notch so the video isn’t over your work. Glance at the camera and it slides out; look back and it hides. Native macOS app with a 72-hour free trial, then a $14.99 one-time license. Submitted by the maker.</td>
+      <td><strong>30% OFF</strong> the one-time license ($14.99 → $10.49) · <code>BLACKFRIDAY30</code></td>
+      <td>Nov 29 - Nov 30, 2026</td>
+    </tr>
   </tbody>
 </table>
 
