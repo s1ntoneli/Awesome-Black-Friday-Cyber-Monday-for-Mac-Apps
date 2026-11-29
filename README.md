@@ -1218,6 +1218,30 @@ Hi there! ❤️ I build Mac apps in public and maintain this repo. Follow me on
       <td><strong>50% OFF</strong> first year of Pro Yearly ($14.99 → $7.49) · <code>NINJABF26</code></td>
       <td>Nov 24 - Dec 2, 2026</td>
     </tr>
+    <tr>
+      <td align="center">💎</td>
+      <td><a href="https://macappkit.com/uptend/">Uptend</a></td>
+      <td>App Updater (native macOS)</td>
+      <td>Finds and installs updates for every Mac app, from direct downloads, Homebrew and the App Store, and checks which apps are ready for macOS 28. A replacement for MacUpdater, which stops working on December 31. Free to scan. Submitted by the maker.</td>
+      <td><strong>40% OFF</strong> first year of Pro Yearly ($9.99 → $5.99) · <code>BF2026</code></td>
+      <td>Nov 29 - Dec 3, 2026</td>
+    </tr>
+    <tr>
+      <td align="center">💎</td>
+      <td><a href="https://macappkit.com/sweepvault/">Sweepvault</a></td>
+      <td>Mac Cleaner (native macOS)</td>
+      <td>Removes only what is certainly safe, shows everything first, and keeps personal files in a 30-day undo vault. Pro adds file recovery and Time Machine search. Submitted by the maker.</td>
+      <td><strong>40% OFF</strong> Pro · Lifetime $29.99 → $17.99 · first year $12.99 → $7.79 · <code>BF2026</code></td>
+      <td>Nov 29 - Dec 3, 2026</td>
+    </tr>
+    <tr>
+      <td align="center">💎</td>
+      <td><a href="https://macappkit.com/loadtide/">Loadtide</a></td>
+      <td>Download Manager (native macOS)</td>
+      <td>Up to 32 connections per file, resume after sleep, Wi-Fi loss or restart, and extensions for Safari, Chrome, Edge, Brave and Arc. Pro adds Site Grabber and schedules. Submitted by the maker.</td>
+      <td><strong>40% OFF</strong> Pro · Lifetime $14.99 → $8.99 · first year $6.99 → $4.19 · <code>BF2026</code></td>
+      <td>Nov 29 - Dec 3, 2026</td>
+    </tr>
   </tbody>
 </table>
 
