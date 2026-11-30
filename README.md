@@ -400,6 +400,14 @@ Hi there! ❤️ I build Mac apps in public and maintain this repo. Follow me on
       <td><strong>50% OFF</strong> Pro one-time license · $12 → $6 · <code>BF2026</code> at checkout</td>
       <td>Nov 22 - Nov 30, 2026</td>
     </tr>
+    <tr>
+      <td align="center">💎</td>
+      <td><a href="https://coffeetext.app">Coffee</a></td>
+      <td>Markdown Notes (native macOS, also iPhone and iPad)</td>
+      <td>Markdown notes kept as plain .md files in your own folder. Sums, currencies and time zones answered beside the line; maths and Mermaid diagrams; meeting notes recorded on the Mac with no bot joining the call. Submitted by the maker.</td>
+      <td><strong>30% OFF</strong> your first payment · first month $4 → $2.80, first year $35 → $24.50, or two-year licence $95 → $66.50 · No code needed, taken off at checkout · 14-day free trial, no card</td>
+      <td>Nov 24 - Dec 8, 2026</td>
+    </tr>
   </tbody>
 </table>
 
