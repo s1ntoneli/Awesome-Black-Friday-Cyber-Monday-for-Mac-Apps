@@ -400,6 +400,14 @@ Hi there! ❤️ I build Mac apps in public and maintain this repo. Follow me on
       <td><strong>50% OFF</strong> Pro one-time license · $12 → $6 · <code>BF2026</code> at checkout</td>
       <td>Nov 22 - Nov 30, 2026</td>
     </tr>
+    <tr>
+      <td align="center">💎</td>
+      <td><a href="https://heysidekick.app/cyber-week/?utm_source=mac-bfcm&amp;utm_medium=directory&amp;utm_campaign=black-friday-2026">Sidekick for Google Tasks</a></td>
+      <td>Google Tasks client (macOS)</td>
+      <td>Native Mac app that floats your Google Tasks on the desktop as small cards beside your work, synced with Google Tasks on your phone and in Gmail. Free for one account and one list. By the maker of this submission.</td>
+      <td><strong>33% OFF</strong> Premium (one-time) · $6 · <code>CYBERWEEK</code></td>
+      <td>Nov 27 - Dec 5, 2026</td>
+    </tr>
   </tbody>
 </table>
 
