@@ -876,6 +876,14 @@ Hi there! ❤️ I build Mac apps in public and maintain this repo. Follow me on
 
 
 
+    <tr>
+      <td align="center">🔥</td>
+      <td><a href="https://briefpic.app/en/trial?utm_source=s1ntoneli&amp;utm_medium=directory&amp;utm_campaign=holiday2026">BriefPic</a></td>
+      <td>[Web / Browser-Only]</td>
+      <td>Make gift certificates and menus in a Mac browser. Submitted by the maker.</td>
+      <td><strong>50% OFF</strong> the one-time Starter Pack, $3.99 → $1.99 for 450 non-expiring HD credits · <code>XMAS50</code></td>
+      <td>Dec 1 – Dec 25, 2026</td>
+    </tr>
   </tbody>
 </table>
 
