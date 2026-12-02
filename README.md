@@ -319,8 +319,8 @@ Hi there! ❤️ I build Mac apps in public and maintain this repo. Follow me on
           <td><a href="https://briskmail.app">Briskmail</a></td>
           <td>Gmail Client (native macOS)</td>
           <td>Native Mac app for Gmail built on the Gmail API, so labels, snooze and Send Later match the web. Keyboard-first, no server of its own.</td>
-          <td><strong>Launch price $39</strong> · One-time purchase, no subscription · No code needed (applied at checkout). Submitted by the maker.</td>
-          <td>Nov 20 - Dec 1, 2026</td>
+          <td><strong>$29 (was $39)</strong> with code BRISK29 · One-time purchase, no subscription · The buy link applies the code. Submitted by the maker.</td>
+          <td>Nov 20 - Dec 7, 2026</td>
         </tr>
 
 
