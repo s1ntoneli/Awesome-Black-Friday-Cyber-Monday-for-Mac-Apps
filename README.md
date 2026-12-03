@@ -768,6 +768,14 @@ Hi there! ❤️ I build Mac apps in public and maintain this repo. Follow me on
       <td><strong>50% OFF</strong> the first payment on any Pro plan with code <code>BF2026</code> · monthly €14 → €7, annual €84 → €42 (EUR)</td>
       <td>Nov 27 - Dec 1, 2026</td>
     </tr>
+    <tr>
+      <td align="center">🔥</td>
+      <td><a href="https://getoffgridai.co/pro/">Off Grid AI Pro</a></td>
+      <td>Native Mac app + iOS / Private On-device AI</td>
+      <td>Private AI that runs on your own Mac and phone: meeting notes with no bot joining the call, dictation into any app, a writing assistant, screen memory, clipboard history, a password vault, local AI chat and image generation. Also Windows, Linux and Android. Submitted by the maker.</td>
+      <td><strong>71% OFF</strong> lifetime license · No code needed · $119 → $34.99 one-time, one key for up to 5 devices · or $7.99/month with the first month free, code <code>CHRISTMAS</code></td>
+      <td>Christmas sale, until Jan 2, 2027</td>
+    </tr>
   </tbody>
 </table>
 
