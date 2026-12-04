@@ -1181,8 +1181,8 @@ Hi there! ❤️ I build Mac apps in public and maintain this repo. Follow me on
       <td><a href="https://scanify.to/pricing">Scanify</a></td>
       <td>Web App / Link &amp; File Security Scanner</td>
       <td>Check a link, file, QR code or IP before you open it: antivirus engine results, domain age, redirect chain and a live screenshot of the page in one risk score. Web-based, not a native Mac app; works in any Mac browser. Submitted by the maker.</td>
-      <td><strong>95% OFF</strong> first month · Pro $20 → $1, then $20/mo · No code needed. Or <strong>50% OFF</strong> Lifetime $29 → $14.50 · <code>BLACKFRIDAY</code> (until Dec 9)</td>
-      <td>Nov 19 - Dec 19, 2026</td>
+      <td>Christmas: 30% off monthly Pro, $6.99/month for 3 months, then $10/month (CHRISTMASPRO); 50% off Lifetime Pro, $59 to $29.50 (CHRISTMAS); 50% off the 7-day pass, $5 to $2.50 (CHRISTMASPASS). Ends January 9, 2027 (UTC).</td>
+      <td>Dec 4, 2026 - Jan 9, 2027</td>
     </tr>
   </tbody>
 </table>
