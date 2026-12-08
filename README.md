@@ -654,6 +654,14 @@ Hi there! ❤️ I build Mac apps in public and maintain this repo. Follow me on
       <td>Nov 2 - Dec 15, 2026</td>
     </tr>
     <tr>
+      <td align="center">🔥</td>
+      <td><a href="https://texttony.app/buy?coupon=BF2026">TextTony</a></td>
+      <td>AI writing assistant (native Mac &amp; Windows)</td>
+      <td>Select text in any app, run a built-in or custom AI action, review the diff, refine it, and replace the original text in place.</td>
+      <td><strong>50% OFF</strong> all one-time licence tiers · 1 Mac $10 → $5 · <code>BF2026</code> · Submitted by the maker.</td>
+      <td>Dec 6 - Dec 10, 2026</td>
+    </tr>
+    <tr>
       <td align="center">—</td>
       <td><a href="https://outlier.host/pricing/?utm_source=s1ntoneli&amp;utm_medium=deals">Outlier</a></td>
       <td>Local AI (native Mac)</td>
