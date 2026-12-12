@@ -400,6 +400,14 @@ Hi there! ❤️ I build Mac apps in public and maintain this repo. Follow me on
       <td><strong>50% OFF</strong> Pro one-time license · $12 → $6 · <code>BF2026</code> at checkout</td>
       <td>Nov 22 - Nov 30, 2026</td>
     </tr>
+    <tr>
+      <td align="center">💎</td>
+      <td><a href="https://usefulmacapps.com/mega-pack">Useful Mac Apps Mega Pack</a></td>
+      <td>Productivity bundle (native macOS)</td>
+      <td>Five native Mac apps for notes, offline email search, tasks, web apps in a side panel, and everyday fixes. 7-day free trial of each. Submitted by the maker.</td>
+      <td><strong>42% OFF</strong> buying them separately · $59.95 → $34.99, one-time purchase · No code needed</td>
+      <td>Dec 12, 2026 - Jan 15, 2027</td>
+    </tr>
   </tbody>
 </table>
 
