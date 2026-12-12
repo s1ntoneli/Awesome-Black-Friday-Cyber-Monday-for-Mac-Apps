@@ -768,6 +768,14 @@ Hi there! ❤️ I build Mac apps in public and maintain this repo. Follow me on
       <td><strong>50% OFF</strong> the first payment on any Pro plan with code <code>BF2026</code> · monthly €14 → €7, annual €84 → €42 (EUR)</td>
       <td>Nov 27 - Dec 1, 2026</td>
     </tr>
+    <tr>
+      <td align="center">💎</td>
+      <td><a href="https://www.taskade.com/pricing">Taskade</a></td>
+      <td>AI App Builder / Workspace (macOS, iOS, iPadOS &amp; web)</td>
+      <td>Taskade Genesis turns one prompt into a working app. Taskade EVE is the agent in the workspace that remembers the work and runs the next step. Native apps on Mac, iPhone and iPad; same workspace on the web. Submitted by the maker.</td>
+      <td><strong>30% OFF</strong> the first year of a yearly plan · <code>CYBER</code> · Pro yearly $120 → $84 · new subscribers only</td>
+      <td>Nov 27 - Dec 31, 2026</td>
+    </tr>
   </tbody>
 </table>
 
