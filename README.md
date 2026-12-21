@@ -1226,6 +1226,14 @@ Hi there! ❤️ I build Mac apps in public and maintain this repo. Follow me on
       <td><strong>60% OFF</strong> One-time ($4.99 → $1.99) · No code needed</td>
       <td>Nov 27 - Dec 1, 2026</td>
     </tr>
+    <tr>
+      <td align="center">🔥</td>
+      <td><a href="https://scanify.to/checkout?plan=lifetime&amp;code=HOLIDAY">Scanify</a></td>
+      <td>Web App / Link &amp; File Security Scanner</td>
+      <td>Check a link, file, QR code or IP before you open it: antivirus engine results, domain age, redirect chain and a live screenshot of the page in one risk score. Web-based, not a native Mac app; works in any Mac browser. Submitted by the maker.</td>
+      <td><strong>50% OFF</strong> Lifetime Pro, one-time · $29 → $14.50 · Code <code>HOLIDAY</code></td>
+      <td>Dec 11, 2026 - Jan 1, 2027</td>
+    </tr>
   </tbody>
 </table>
 
