@@ -1226,6 +1226,22 @@ Hi there! ❤️ I build Mac apps in public and maintain this repo. Follow me on
       <td><strong>60% OFF</strong> One-time ($4.99 → $1.99) · No code needed</td>
       <td>Nov 27 - Dec 1, 2026</td>
     </tr>
+    <tr>
+      <td align="center">🔥</td>
+      <td><a href="https://cardlifeboat.com/pricing/?utm_source=s1ntoneli&amp;utm_medium=deals&amp;utm_campaign=holiday-2026">Card Lifeboat</a></td>
+      <td>Photo recovery (Mac, Windows)</td>
+      <td>Recovers deleted photos and files from memory cards and USB sticks on Mac or Windows; free to scan, preview and save 10 files; reading a card directly on Windows is still being tested. We make it.</td>
+      <td><strong>50% OFF</strong> one-time licence, $14.50 · <code>HOLIDAY</code></td>
+      <td>Dec 6 - Dec 24, 2026</td>
+    </tr>
+    <tr>
+      <td align="center">🔥</td>
+      <td><a href="https://gridhound.app/pricing/?utm_source=s1ntoneli&amp;utm_medium=deals&amp;utm_campaign=holiday-2026">Grid Hound</a></td>
+      <td>Land navigation planner (Mac, Windows)</td>
+      <td>Plans MGRS land-navigation lanes on Mac or Windows, with true-scale USGS prints on Mac; free to start, free prints carry a small mark. We make it.</td>
+      <td><strong>50% OFF</strong> one-time licence, $14.50 · <code>HOLIDAY</code></td>
+      <td>Dec 6 - Dec 24, 2026</td>
+    </tr>
   </tbody>
 </table>
 
