@@ -1232,7 +1232,7 @@ Hi there! ❤️ I build Mac apps in public and maintain this repo. Follow me on
       <td>Photo recovery (Mac, Windows)</td>
       <td>Recovers deleted photos and files from memory cards and USB sticks on Mac or Windows; free to scan, preview and save 10 files; reading a card directly on Windows is still being tested. We make it.</td>
       <td><strong>27% off, only $21.17 until January 31</strong> · one-time licence · <code>NEWYEAR27</code></td>
-      <td>Dec 6 - Dec 24, 2026</td>
+      <td>Dec 25, 2026 - Jan 31, 2027</td>
     </tr>
     <tr>
       <td align="center">🔥</td>
@@ -1240,7 +1240,7 @@ Hi there! ❤️ I build Mac apps in public and maintain this repo. Follow me on
       <td>Land navigation planner (Mac, Windows)</td>
       <td>Plans MGRS land-navigation lanes on Mac or Windows, with true-scale USGS prints on Mac; free to start, free prints carry a small mark. We make it.</td>
       <td><strong>27% off, only $21.17 until January 31</strong> · one-time licence · <code>NEWYEAR27</code></td>
-      <td>Dec 6 - Dec 24, 2026</td>
+      <td>Dec 25, 2026 - Jan 31, 2027</td>
     </tr>
   </tbody>
 </table>
